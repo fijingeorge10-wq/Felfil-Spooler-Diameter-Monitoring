@@ -1,10 +1,26 @@
-Project Overview
+### Project Overview
 
 This project explores a camera-based approach to monitoring filament diameter during extrusion using the Felfil Spooler+.
 
 The goal is to acquire the diameter measurements displayed on the machine's LCD, convert them into numerical data, visualize the measurements against time, and export the results to CSV for further analysis.
 
 The approach does not require modification of the Arduino firmware.
+
+### Project Demonstration
+
+This video demonstrates the camera-based filament diameter monitoring system developed for the Felfil Spooler+.
+
+The system uses OpenCV and Tesseract OCR to extract numerical diameter measurements from the LCD display. The recognized values are used to generate a live diameter-versus-time graph and record timestamped measurements in CSV format.
+
+https://github.com/user-attachments/assets/1ceaec95-a8b7-411c-8e59-424c76c075cb
+
+
+
+
+
+**Target filament diameter:** 1.75 mm
+
+**Camera options:** Android IP camera or USB webcam.
 
 Technologies Used
 
@@ -20,7 +36,7 @@ CSV — Measurement data recording
 
 Android IP Webcam or USB webcam — Image acquisition
 
-Working Principle
+### Working Principle
 
 A camera continuously captures the Felfil Spooler+ LCD.
 
@@ -54,7 +70,7 @@ py felfil_live_diameter_usb_webcam.py
 
 Select the region containing the actual measured diameter when the camera preview opens.
 
-Measurement Configuration
+### Measurement Configuration
 
 Nominal filament diameter: 1.75 mm
 
@@ -64,7 +80,7 @@ Accepted numerical range: 1.0–2.5 mm
 
 Output: live graph and timestamped CSV measurements
 
-Current Limitations
+### Current Limitations
 
 Recognition accuracy depends on camera focus, lighting and LCD visibility.
 
