@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/1ceaec95-a8b7-411c-8e59-424c76c075cb
 
 **Camera options:** Android IP camera or USB webcam.
 
-Technologies Used
+**Technologies Used:**
 
 Python
 
